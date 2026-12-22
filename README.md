@@ -8,6 +8,7 @@ app stores and in-app settings have a stable link.
 | Temp Mail / TempMails.online | [tempmails/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/tempmails/privacy-policy.html) | [tempmails/terms.html](https://irfanullahkhan12.github.io/privacypolicylinks/tempmails/terms.html) |
 | Totomoto | [totomoto/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/totomoto/privacy-policy.html) | — |
 | Jam Guitar | [jamguitar/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/jamguitar/privacy-policy.html) | — |
+| Dibo: Fire Dive | [dibo/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/dibo/privacy-policy.html) | [dibo/terms.html](https://irfanullahkhan12.github.io/privacypolicylinks/dibo/terms.html) |
 
 ## Publishing
 
