@@ -10,6 +10,7 @@ app stores and in-app settings have a stable link.
 | Jam Guitar | [jamguitar/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/jamguitar/privacy-policy.html) | — |
 | Dibo: Fire Dive | [dibo/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/dibo/privacy-policy.html) | [dibo/terms.html](https://irfanullahkhan12.github.io/privacypolicylinks/dibo/terms.html) |
 | DocuTools | [docutools/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/docutools/privacy-policy.html) | [docutools/terms.html](https://irfanullahkhan12.github.io/privacypolicylinks/docutools/terms.html) |
+| Chill Lane | [chilllane/privacy-policy.html](https://irfanullahkhan12.github.io/privacypolicylinks/chilllane/privacy-policy.html) | [chilllane/terms.html](https://irfanullahkhan12.github.io/privacypolicylinks/chilllane/terms.html) |
 
 ## Publishing
 
